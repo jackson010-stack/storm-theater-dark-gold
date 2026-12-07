@@ -1,6 +1,7 @@
 build/
 __pycache__/
 *.pyc
-*.jks
-*.keystore
 *.idsig
+*.jks
+!keys/bp-theme-key.jks
+*.keystore
