@@ -1,0 +1,100 @@
+.class public final Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+# interfaces
+.implements Lx51;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lx51;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Landroidx/camera/camera2/config/UseCaseCameraConfig;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/camera/camera2/config/UseCaseCameraConfig;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;->a:Landroidx/camera/camera2/config/UseCaseCameraConfig;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static create(Landroidx/camera/camera2/config/UseCaseCameraConfig;)Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;-><init>(Landroidx/camera/camera2/config/UseCaseCameraConfig;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static provideSessionProcessor(Landroidx/camera/camera2/config/UseCaseCameraConfig;)Landroidx/camera/core/impl/SessionProcessor;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/camera/camera2/config/UseCaseCameraConfig;->provideSessionProcessor()Landroidx/camera/core/impl/SessionProcessor;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public get()Landroidx/camera/core/impl/SessionProcessor;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;->a:Landroidx/camera/camera2/config/UseCaseCameraConfig;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;->provideSessionProcessor(Landroidx/camera/camera2/config/UseCaseCameraConfig;)Landroidx/camera/core/impl/SessionProcessor;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public bridge synthetic get()Ljava/lang/Object;
+    .locals 0
+
+    .line 8
+    invoke-virtual {p0}, Landroidx/camera/camera2/config/UseCaseCameraConfig_ProvideSessionProcessorFactory;->get()Landroidx/camera/core/impl/SessionProcessor;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,36 @@
+.class public final Lcom/anythink/core/common/v/b/h;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public a:Landroid/content/Context;
+
+.field public b:Ljava/lang/String;
+
+.field public c:Lcom/anythink/core/e/l;
+
+.field public d:Lcom/anythink/core/common/v/b/b;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lcom/anythink/core/e/l;Lcom/anythink/core/common/v/b/b;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    iput-object p1, p0, Lcom/anythink/core/common/v/b/h;->a:Landroid/content/Context;
+
+    .line 6
+    iput-object p2, p0, Lcom/anythink/core/common/v/b/h;->b:Ljava/lang/String;
+
+    .line 8
+    iput-object p3, p0, Lcom/anythink/core/common/v/b/h;->c:Lcom/anythink/core/e/l;
+
+    .line 10
+    iput-object p4, p0, Lcom/anythink/core/common/v/b/h;->d:Lcom/anythink/core/common/v/b/b;
+
+    .line 12
+    return-void
+.end method

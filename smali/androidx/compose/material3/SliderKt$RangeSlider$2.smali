@@ -1,0 +1,182 @@
+.class final Landroidx/compose/material3/SliderKt$RangeSlider$2;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+# interfaces
+.implements Leb0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/compose/material3/SliderKt;->RangeSlider(Lmp;Lza0;Landroidx/compose/ui/Modifier;ZLmp;ILya0;Landroidx/compose/material3/SliderColors;Landroidx/compose/runtime/Composer;II)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Leb0;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Landroidx/compose/foundation/interaction/MutableInteractionSource;
+
+.field public final synthetic b:Landroidx/compose/material3/SliderColors;
+
+.field public final synthetic c:Z
+
+
+# direct methods
+.method public constructor <init>(Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/material3/SliderColors;Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Landroidx/compose/material3/SliderKt$RangeSlider$2;->a:Landroidx/compose/foundation/interaction/MutableInteractionSource;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Landroidx/compose/material3/SliderKt$RangeSlider$2;->b:Landroidx/compose/material3/SliderColors;
+
+    .line 7
+    .line 8
+    iput-boolean p3, p0, Landroidx/compose/material3/SliderKt$RangeSlider$2;->c:Z
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 46
+    check-cast p1, Landroidx/compose/material3/RangeSliderState;
+
+    check-cast p2, Landroidx/compose/runtime/Composer;
+
+    check-cast p3, Ljava/lang/Number;
+
+    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
+
+    move-result p3
+
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/compose/material3/SliderKt$RangeSlider$2;->invoke(Landroidx/compose/material3/RangeSliderState;Landroidx/compose/runtime/Composer;I)V
+
+    sget-object p0, Lxr1;->a:Lxr1;
+
+    return-object p0
+.end method
+
+.method public final invoke(Landroidx/compose/material3/RangeSliderState;Landroidx/compose/runtime/Composer;I)V
+    .locals 12
+    .annotation build Landroidx/compose/runtime/Composable;
+    .end annotation
+
+    .annotation build Landroidx/compose/runtime/ComposableTarget;
+        applier = "androidx.compose.ui.UiComposable"
+    .end annotation
+
+    .line 1
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p1, -0x1
+
+    .line 8
+    const-string v0, "androidx.compose.material3.RangeSlider.<anonymous> (Slider.kt:520)"
+
+    .line 9
+    .line 10
+    const v1, -0x6d330461
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-static {v1, p3, p1, v0}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    :cond_0
+    sget-object v2, Landroidx/compose/material3/SliderDefaults;->INSTANCE:Landroidx/compose/material3/SliderDefaults;
+
+    .line 17
+    .line 18
+    const v10, 0x30006
+
+    .line 19
+    .line 20
+    .line 21
+    const/16 v11, 0x12
+
+    .line 22
+    .line 23
+    iget-object v3, p0, Landroidx/compose/material3/SliderKt$RangeSlider$2;->a:Landroidx/compose/foundation/interaction/MutableInteractionSource;
+
+    .line 24
+    .line 25
+    const/4 v4, 0x0
+
+    .line 26
+    iget-object v5, p0, Landroidx/compose/material3/SliderKt$RangeSlider$2;->b:Landroidx/compose/material3/SliderColors;
+
+    .line 27
+    .line 28
+    iget-boolean v6, p0, Landroidx/compose/material3/SliderKt$RangeSlider$2;->c:Z
+
+    .line 29
+    .line 30
+    const-wide/16 v7, 0x0
+
+    .line 31
+    .line 32
+    move-object v9, p2
+
+    .line 33
+    invoke-virtual/range {v2 .. v11}, Landroidx/compose/material3/SliderDefaults;->Thumb-9LiSoMs(Landroidx/compose/foundation/interaction/MutableInteractionSource;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/SliderColors;ZJLandroidx/compose/runtime/Composer;II)V
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 37
+    .line 38
+    .line 39
+    move-result p0
+
+    .line 40
+    if-eqz p0, :cond_1
+
+    .line 41
+    .line 42
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    .line 43
+    .line 44
+    .line 45
+    :cond_1
+    return-void
+.end method

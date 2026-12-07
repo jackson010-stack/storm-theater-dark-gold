@@ -1,0 +1,79 @@
+.class public final synthetic Lj10;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lk10;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lk10;B)V
+    .locals 0
+
+    .line 1
+    iput-byte p2, p0, Lj10;->a:B
+
+    .line 3
+    iput-object p1, p0, Lj10;->b:Lk10;
+
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/content/DialogInterface;I)V
+    .locals 2
+
+    .line 1
+    iget-byte p2, p0, Lj10;->a:B
+
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    iget-object p0, p0, Lj10;->b:Lk10;
+
+    .line 7
+    packed-switch p2, :pswitch_data_0
+
+    .line 10
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+
+    .line 13
+    invoke-virtual {p0, v0, v1, v1}, Lk10;->a(Ljava/lang/String;ZZ)V
+
+    .line 16
+    return-void
+
+    .line 17
+    :pswitch_0
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+
+    .line 20
+    const/4 p1, 0x1
+
+    .line 21
+    invoke-virtual {p0, v0, p1, v1}, Lk10;->a(Ljava/lang/String;ZZ)V
+
+    .line 24
+    return-void
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

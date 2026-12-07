@@ -1,0 +1,18 @@
+.class public Lcom/anythink/core/api/ATCommonConfig;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static volatile isShowInitErrorTips:Z = true
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method

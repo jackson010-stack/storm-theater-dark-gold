@@ -1,0 +1,102 @@
+.class final Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection$fling$1;
+.super Lyt;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+
+# annotations
+.annotation runtime Luy;
+    c = "androidx.compose.foundation.layout.WindowInsetsNestedScrollConnection"
+    f = "WindowInsetsConnection.android.kt"
+    l = {
+        0x12d,
+        0x147,
+        0x160
+    }
+    m = "fling-huYlsQE"
+    v = 0x1
+.end annotation
+
+
+# instance fields
+.field public d:J
+
+.field public e:F
+
+.field public f:Lu71;
+
+.field public synthetic g:Ljava/lang/Object;
+
+.field public final synthetic h:Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection;
+
+.field public i:I
+
+
+# direct methods
+.method public constructor <init>(Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection;Lxt;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection$fling$1;->h:Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, Lyt;-><init>(Lxt;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+
+    .line 1
+    iput-object p1, p0, Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection$fling$1;->g:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection$fling$1;->i:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection$fling$1;->i:I
+
+    .line 9
+    .line 10
+    const/4 v3, 0x0
+
+    .line 11
+    const/4 v4, 0x0
+
+    .line 12
+    iget-object v0, p0, Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection$fling$1;->h:Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection;
+
+    .line 13
+    .line 14
+    const-wide/16 v1, 0x0
+
+    .line 15
+    .line 16
+    move-object v5, p0
+
+    .line 17
+    invoke-static/range {v0 .. v5}, Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection;->access$fling-huYlsQE(Landroidx/compose/foundation/layout/WindowInsetsNestedScrollConnection;JFZLxt;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p0
+
+    .line 21
+    return-object p0
+.end method

@@ -1,0 +1,522 @@
+.class public Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;
+.super Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+
+.field b:Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;
+
+.field c:Ljava/lang/String;
+
+.field private d:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;-><init>()V
+
+    .line 4
+    const-string v0, ""
+
+    .line 6
+    iput-object v0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->a:Ljava/lang/String;
+
+    .line 8
+    new-instance v0, Ljava/util/HashMap;
+
+    .line 10
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    .line 13
+    iput-object v0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->d:Ljava/util/Map;
+
+    .line 15
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Ljava/util/Map;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->d:Ljava/util/Map;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic b(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/core/api/ATCustomLoadListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/core/api/bridge/ATBaseAdInternalAdapter;->mLoadListener:Lcom/anythink/core/api/ATCustomLoadListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic c(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic d(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic e(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic f(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic g(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic h(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic i(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic j(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/core/api/ATCustomLoadListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/core/api/bridge/ATBaseAdInternalAdapter;->mLoadListener:Lcom/anythink/core/api/ATCustomLoadListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic k(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic l(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic m(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic n(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic o(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic p(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public static synthetic q(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;)Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialAdapter;->mImpressListener:Lcom/anythink/interstitial/unitgroup/api/CustomInterstitialEventListener;
+
+    .line 3
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public baseOnAdapterBridgeVersion()I
+    .locals 0
+
+    .line 1
+    invoke-static {}, Lcom/anythink/network/adx/AdxATInitManager;->getInstance()Lcom/anythink/network/adx/AdxATInitManager;
+
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p0}, Lcom/anythink/network/adx/AdxATInitManager;->getAdapterBridgeVersion()I
+
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+.end method
+
+.method public destory()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->b:Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;
+
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 5
+    invoke-virtual {v0}, Lcom/smartdigimkt/t4/s;->destroy()V
+
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    iput-object v0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->b:Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;
+
+    .line 11
+    :cond_0
+    return-void
+.end method
+
+.method public getNetworkInfoMap()Ljava/util/Map;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->b:Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;
+
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 5
+    invoke-virtual {p0}, Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;->getExtraInfoMap()Ljava/util/Map;
+
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public getNetworkName()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    const-string p0, "MyOffer"
+
+    .line 3
+    return-object p0
+.end method
+
+.method public getNetworkPlacementId()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->a:Ljava/lang/String;
+
+    .line 3
+    return-object p0
+.end method
+
+.method public getNetworkSDKVersion()Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-static {}, Lcom/anythink/network/adx/AdxATInitManager;->getInstance()Lcom/anythink/network/adx/AdxATInitManager;
+
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p0}, Lcom/anythink/network/adx/AdxATInitManager;->getNetworkVersion()Ljava/lang/String;
+
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public initNetworkObjectByPlacementId(Landroid/content/Context;Ljava/util/Map;Ljava/util/Map;)Z
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->d:Ljava/util/Map;
+
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 7
+    move-result-object v2
+
+    .line 8
+    const-string v3, "sdm_e_l_params"
+
+    .line 10
+    invoke-interface {v0, v3, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 13
+    invoke-virtual {p0, p1, p2, p3}, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->loadCustomNetworkAd(Landroid/content/Context;Ljava/util/Map;Ljava/util/Map;)V
+
+    .line 16
+    return v1
+.end method
+
+.method public isAdReady()Z
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->b:Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;
+
+    .line 3
+    if-eqz p0, :cond_0
+
+    .line 5
+    invoke-virtual {p0}, Lcom/smartdigimkt/t4/s;->isAdReady()Z
+
+    .line 8
+    move-result p0
+
+    .line 9
+    return p0
+
+    .line 10
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 11
+    return p0
+.end method
+
+.method public loadCustomNetworkAd(Landroid/content/Context;Ljava/util/Map;Ljava/util/Map;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    const-string p3, "my_oid"
+
+    .line 3
+    const-string v0, ""
+
+    .line 5
+    invoke-static {p2, p3, v0}, Lcom/anythink/core/api/ATInitMediation;->getStringFromMap(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 8
+    move-result-object p3
+
+    .line 9
+    iput-object p3, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->a:Ljava/lang/String;
+
+    .line 11
+    const-string p3, "adx_placement_id"
+
+    .line 13
+    invoke-static {p2, p3}, Lcom/anythink/core/api/ATInitMediation;->getStringFromMap(Ljava/util/Map;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 16
+    move-result-object p3
+
+    .line 17
+    iput-object p3, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->c:Ljava/lang/String;
+
+    .line 19
+    invoke-static {p3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 22
+    move-result p3
+
+    .line 23
+    if-eqz p3, :cond_0
+
+    .line 25
+    const-string p1, "placement id is empty"
+
+    .line 27
+    invoke-virtual {p0, v0, p1}, Lcom/anythink/core/api/bridge/ATBaseAdAdapter;->notifyATLoadFail(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 30
+    return-void
+
+    .line 31
+    :cond_0
+    invoke-static {}, Lcom/anythink/network/adx/AdxATInitManager;->getInstance()Lcom/anythink/network/adx/AdxATInitManager;
+
+    .line 34
+    move-result-object p3
+
+    .line 35
+    new-instance v0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter$a;
+
+    .line 37
+    invoke-direct {v0, p0, p1, p2}, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter$a;-><init>(Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;Landroid/content/Context;Ljava/util/Map;)V
+
+    .line 40
+    invoke-virtual {p3, p1, p2, v0}, Lcom/anythink/network/adx/AdxATInitManager;->initSDK(Landroid/content/Context;Ljava/util/Map;Lcom/anythink/core/api/MediationInitCallback;)V
+
+    .line 43
+    return-void
+.end method
+
+.method public show(Landroid/app/Activity;)V
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->isAdReady()Z
+
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 7
+    iget-object v0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->d:Ljava/util/Map;
+
+    .line 9
+    iget-object v1, p0, Lcom/anythink/core/api/bridge/ATBaseAdInternalAdapter;->mScenario:Ljava/lang/String;
+
+    .line 11
+    const-string v2, "extra_scenario"
+
+    .line 13
+    invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16
+    iget-object p0, p0, Lcom/anythink/network/myoffer/MyOfferATInterstitialAdapter;->b:Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;
+
+    .line 18
+    invoke-virtual {p0, p1}, Lcom/smartdigimkt/sdk/api/format/myoffer/SDMMyOfferInterstitialAd;->show(Landroid/app/Activity;)V
+
+    .line 21
+    :cond_0
+    return-void
+.end method

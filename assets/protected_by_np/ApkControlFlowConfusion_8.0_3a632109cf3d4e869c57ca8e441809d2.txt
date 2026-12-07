@@ -1,0 +1,4 @@
+ProtectTime: 2026-12-06 09:14:27
+Function: 控制流混淆8.0
+Version: 3.2.17
+Attention: 仅用于个人代码保护，禁止用于非法用途！

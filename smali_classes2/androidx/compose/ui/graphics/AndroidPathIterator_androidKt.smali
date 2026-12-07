@@ -1,0 +1,177 @@
+.class public final Landroidx/compose/ui/graphics/AndroidPathIterator_androidKt;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/compose/ui/graphics/AndroidPathIterator_androidKt$WhenMappings;
+    }
+.end annotation
+
+
+# direct methods
+.method public static final PathIterator(Landroidx/compose/ui/graphics/Path;Landroidx/compose/ui/graphics/PathIterator$ConicEvaluation;F)Landroidx/compose/ui/graphics/PathIterator;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroidx/compose/ui/graphics/AndroidPathIterator;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1, p2}, Landroidx/compose/ui/graphics/AndroidPathIterator;-><init>(Landroidx/compose/ui/graphics/Path;Landroidx/compose/ui/graphics/PathIterator$ConicEvaluation;F)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static synthetic PathIterator$default(Landroidx/compose/ui/graphics/Path;Landroidx/compose/ui/graphics/PathIterator$ConicEvaluation;FILjava/lang/Object;)Landroidx/compose/ui/graphics/PathIterator;
+    .locals 0
+
+    .line 1
+    and-int/lit8 p4, p3, 0x2
+
+    .line 2
+    .line 3
+    if-eqz p4, :cond_0
+
+    .line 4
+    .line 5
+    sget-object p1, Landroidx/compose/ui/graphics/PathIterator$ConicEvaluation;->AsQuadratics:Landroidx/compose/ui/graphics/PathIterator$ConicEvaluation;
+
+    .line 6
+    .line 7
+    :cond_0
+    and-int/lit8 p3, p3, 0x4
+
+    .line 8
+    .line 9
+    if-eqz p3, :cond_1
+
+    .line 10
+    .line 11
+    const/high16 p2, 0x3e800000    # 0.25f
+
+    .line 12
+    .line 13
+    :cond_1
+    invoke-static {p0, p1, p2}, Landroidx/compose/ui/graphics/AndroidPathIterator_androidKt;->PathIterator(Landroidx/compose/ui/graphics/Path;Landroidx/compose/ui/graphics/PathIterator$ConicEvaluation;F)Landroidx/compose/ui/graphics/PathIterator;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    return-object p0
+.end method
+
+.method public static final access$toPathSegmentType(Landroidx/graphics/path/PathSegment$Type;)Landroidx/compose/ui/graphics/PathSegment$Type;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroidx/compose/ui/graphics/AndroidPathIterator_androidKt$WhenMappings;->$EnumSwitchMapping$0:[I
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    aget p0, v0, p0
+
+    .line 8
+    .line 9
+    packed-switch p0, :pswitch_data_0
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-static {}, Lhq1;->j()V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 p0, 0x0
+
+    .line 16
+    return-object p0
+
+    .line 17
+    :pswitch_0
+    sget-object p0, Landroidx/compose/ui/graphics/PathSegment$Type;->Done:Landroidx/compose/ui/graphics/PathSegment$Type;
+
+    .line 18
+    .line 19
+    return-object p0
+
+    .line 20
+    :pswitch_1
+    sget-object p0, Landroidx/compose/ui/graphics/PathSegment$Type;->Close:Landroidx/compose/ui/graphics/PathSegment$Type;
+
+    .line 21
+    .line 22
+    return-object p0
+
+    .line 23
+    :pswitch_2
+    sget-object p0, Landroidx/compose/ui/graphics/PathSegment$Type;->Cubic:Landroidx/compose/ui/graphics/PathSegment$Type;
+
+    .line 24
+    .line 25
+    return-object p0
+
+    .line 26
+    :pswitch_3
+    sget-object p0, Landroidx/compose/ui/graphics/PathSegment$Type;->Conic:Landroidx/compose/ui/graphics/PathSegment$Type;
+
+    .line 27
+    .line 28
+    return-object p0
+
+    .line 29
+    :pswitch_4
+    sget-object p0, Landroidx/compose/ui/graphics/PathSegment$Type;->Quadratic:Landroidx/compose/ui/graphics/PathSegment$Type;
+
+    .line 30
+    .line 31
+    return-object p0
+
+    .line 32
+    :pswitch_5
+    sget-object p0, Landroidx/compose/ui/graphics/PathSegment$Type;->Line:Landroidx/compose/ui/graphics/PathSegment$Type;
+
+    .line 33
+    .line 34
+    return-object p0
+
+    .line 35
+    :pswitch_6
+    sget-object p0, Landroidx/compose/ui/graphics/PathSegment$Type;->Move:Landroidx/compose/ui/graphics/PathSegment$Type;
+
+    .line 36
+    .line 37
+    return-object p0
+
+    .line 38
+    nop
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

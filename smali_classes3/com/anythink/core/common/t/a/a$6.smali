@@ -1,0 +1,70 @@
+.class final Lcom/anythink/core/common/t/a/a$6;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/anythink/core/common/t/a/a;->h()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Z
+
+.field final synthetic b:Lcom/anythink/core/common/t/a/a;
+
+
+# direct methods
+.method public constructor <init>(Lcom/anythink/core/common/t/a/a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/anythink/core/common/t/a/a$6;->b:Lcom/anythink/core/common/t/a/a;
+
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    iput-boolean p1, p0, Lcom/anythink/core/common/t/a/a$6;->a:Z
+
+    .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    .line 1
+    :try_start_0
+    invoke-static {}, Lcom/anythink/core/common/t/a/b/a;->a()Lcom/anythink/core/common/t/a/b/a;
+
+    .line 4
+    iget-boolean p0, p0, Lcom/anythink/core/common/t/a/a$6;->a:Z
+
+    .line 6
+    invoke-static {p0}, Lcom/anythink/core/common/t/a/b/a;->a(Z)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 9
+    :catchall_0
+    return-void
+.end method

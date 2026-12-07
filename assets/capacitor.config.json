@@ -1,0 +1,11 @@
+{
+	"appId": "com.txzjxz.zjxj",
+	"appName": "风暴剧场",
+	"webDir": "dist",
+	"loggingBehavior": "none",
+	"plugins": {
+		"CapacitorHttp": {
+			"enabled": true
+		}
+	}
+}

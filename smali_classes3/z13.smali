@@ -1,0 +1,21 @@
+.class public abstract Lz13;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+
+# direct methods
+.method public static a(III)I
+    .locals 0
+
+    .line 1
+    sub-int/2addr p0, p1
+
+    .line 2
+    mul-int/lit8 p0, p0, 0x2
+
+    .line 4
+    add-int/2addr p0, p2
+
+    .line 5
+    return p0
+.end method

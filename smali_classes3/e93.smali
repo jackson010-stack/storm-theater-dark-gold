@@ -1,0 +1,167 @@
+.class public final Le93;
+.super Lq0;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Le93;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:Li93;
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:[Lj93;
+
+.field public final e:[Lg93;
+
+.field public final f:[Ljava/lang/String;
+
+.field public final g:[Lb93;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, La93;
+
+    .line 3
+    const/4 v1, 0x5
+
+    .line 4
+    invoke-direct {v0, v1}, La93;-><init>(B)V
+
+    .line 7
+    sput-object v0, Le93;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Li93;Ljava/lang/String;Ljava/lang/String;[Lj93;[Lg93;[Ljava/lang/String;[Lb93;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    iput-object p1, p0, Le93;->a:Li93;
+
+    .line 6
+    iput-object p2, p0, Le93;->b:Ljava/lang/String;
+
+    .line 8
+    iput-object p3, p0, Le93;->c:Ljava/lang/String;
+
+    .line 10
+    iput-object p4, p0, Le93;->d:[Lj93;
+
+    .line 12
+    iput-object p5, p0, Le93;->e:[Lg93;
+
+    .line 14
+    iput-object p6, p0, Le93;->f:[Ljava/lang/String;
+
+    .line 16
+    iput-object p7, p0, Le93;->g:[Lb93;
+
+    .line 18
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x4f45
+
+    .line 3
+    invoke-static {p1, v0}, Lut2;->m(Landroid/os/Parcel;I)I
+
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    iget-object v2, p0, Le93;->a:Li93;
+
+    .line 10
+    invoke-static {p1, v1, v2, p2}, Lut2;->h(Landroid/os/Parcel;ILandroid/os/Parcelable;I)V
+
+    .line 13
+    const/4 v1, 0x2
+
+    .line 14
+    iget-object v2, p0, Le93;->b:Ljava/lang/String;
+
+    .line 16
+    invoke-static {p1, v1, v2}, Lut2;->i(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 19
+    const/4 v1, 0x3
+
+    .line 20
+    iget-object v2, p0, Le93;->c:Ljava/lang/String;
+
+    .line 22
+    invoke-static {p1, v1, v2}, Lut2;->i(Landroid/os/Parcel;ILjava/lang/String;)V
+
+    .line 25
+    const/4 v1, 0x4
+
+    .line 26
+    iget-object v2, p0, Le93;->d:[Lj93;
+
+    .line 28
+    invoke-static {p1, v1, v2, p2}, Lut2;->k(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
+
+    .line 31
+    const/4 v1, 0x5
+
+    .line 32
+    iget-object v2, p0, Le93;->e:[Lg93;
+
+    .line 34
+    invoke-static {p1, v1, v2, p2}, Lut2;->k(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
+
+    .line 37
+    const/4 v1, 0x6
+
+    .line 38
+    iget-object v2, p0, Le93;->f:[Ljava/lang/String;
+
+    .line 40
+    invoke-static {p1, v1, v2}, Lut2;->j(Landroid/os/Parcel;I[Ljava/lang/String;)V
+
+    .line 43
+    const/4 v1, 0x7
+
+    .line 44
+    iget-object p0, p0, Le93;->g:[Lb93;
+
+    .line 46
+    invoke-static {p1, v1, p0, p2}, Lut2;->k(Landroid/os/Parcel;I[Landroid/os/Parcelable;I)V
+
+    .line 49
+    invoke-static {p1, v0}, Lut2;->n(Landroid/os/Parcel;I)V
+
+    .line 52
+    return-void
+.end method

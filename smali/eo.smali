@@ -1,0 +1,327 @@
+.class public final synthetic Leo;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+# interfaces
+.implements Ldb0;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Landroidx/compose/ui/Modifier;
+
+.field public final synthetic c:Z
+
+.field public final synthetic d:I
+
+.field public final synthetic e:Ljava/lang/Object;
+
+.field public final synthetic f:Ljava/lang/Object;
+
+.field public final synthetic g:Ljava/lang/Object;
+
+.field public final synthetic h:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroidx/compose/ui/Modifier;Landroidx/compose/material3/SliderState;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Leb0;Leb0;I)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput-byte v0, p0, Leo;->a:B
+
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Leo;->b:Landroidx/compose/ui/Modifier;
+
+    .line 8
+    .line 9
+    iput-object p2, p0, Leo;->e:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    iput-boolean p3, p0, Leo;->c:Z
+
+    .line 12
+    .line 13
+    iput-object p4, p0, Leo;->f:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    iput-object p5, p0, Leo;->g:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    iput-object p6, p0, Leo;->h:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    iput p7, p0, Leo;->d:I
+
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ZLandroidx/compose/ui/state/ToggleableState;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/CheckboxColors;Landroidx/compose/ui/graphics/drawscope/Stroke;Landroidx/compose/ui/graphics/drawscope/Stroke;I)V
+    .locals 1
+
+    .line 22
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Leo;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Leo;->c:Z
+
+    iput-object p2, p0, Leo;->e:Ljava/lang/Object;
+
+    iput-object p3, p0, Leo;->b:Landroidx/compose/ui/Modifier;
+
+    iput-object p4, p0, Leo;->f:Ljava/lang/Object;
+
+    iput-object p5, p0, Leo;->g:Ljava/lang/Object;
+
+    iput-object p6, p0, Leo;->h:Ljava/lang/Object;
+
+    iput p7, p0, Leo;->d:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 24
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    iget-byte v1, v0, Leo;->a:B
+
+    .line 4
+    .line 5
+    sget-object v2, Lxr1;->a:Lxr1;
+
+    .line 6
+    .line 7
+    iget v3, v0, Leo;->d:I
+
+    .line 8
+    .line 9
+    iget-object v4, v0, Leo;->h:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    iget-object v5, v0, Leo;->g:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    iget-object v6, v0, Leo;->f:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    iget-object v7, v0, Leo;->e:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    packed-switch v1, :pswitch_data_0
+
+    .line 18
+    .line 19
+    .line 20
+    move-object v9, v7
+
+    .line 21
+    check-cast v9, Landroidx/compose/material3/SliderState;
+
+    .line 22
+    .line 23
+    move-object v11, v6
+
+    .line 24
+    check-cast v11, Landroidx/compose/foundation/interaction/MutableInteractionSource;
+
+    .line 25
+    .line 26
+    move-object v12, v5
+
+    .line 27
+    check-cast v12, Leb0;
+
+    .line 28
+    .line 29
+    move-object v13, v4
+
+    .line 30
+    check-cast v13, Leb0;
+
+    .line 31
+    .line 32
+    move-object/from16 v14, p1
+
+    .line 33
+    .line 34
+    check-cast v14, Landroidx/compose/runtime/Composer;
+
+    .line 35
+    .line 36
+    move-object/from16 v1, p2
+
+    .line 37
+    .line 38
+    check-cast v1, Ljava/lang/Integer;
+
+    .line 39
+    .line 40
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 41
+    .line 42
+    .line 43
+    sget v1, Landroidx/compose/material3/SliderKt;->a:F
+
+    .line 44
+    .line 45
+    or-int/lit8 v1, v3, 0x1
+
+    .line 46
+    .line 47
+    invoke-static {v1}, Landroidx/compose/runtime/RecomposeScopeImplKt;->updateChangedFlags(I)I
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v15
+
+    .line 51
+    iget-object v8, v0, Leo;->b:Landroidx/compose/ui/Modifier;
+
+    .line 52
+    .line 53
+    iget-boolean v10, v0, Leo;->c:Z
+
+    .line 54
+    .line 55
+    invoke-static/range {v8 .. v15}, Landroidx/compose/material3/SliderKt;->b(Landroidx/compose/ui/Modifier;Landroidx/compose/material3/SliderState;ZLandroidx/compose/foundation/interaction/MutableInteractionSource;Leb0;Leb0;Landroidx/compose/runtime/Composer;I)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-object v2
+
+    .line 59
+    :pswitch_0
+    move-object/from16 v17, v7
+
+    .line 60
+    .line 61
+    check-cast v17, Landroidx/compose/ui/state/ToggleableState;
+
+    .line 62
+    .line 63
+    move-object/from16 v19, v6
+
+    .line 64
+    .line 65
+    check-cast v19, Landroidx/compose/material3/CheckboxColors;
+
+    .line 66
+    .line 67
+    move-object/from16 v20, v5
+
+    .line 68
+    .line 69
+    check-cast v20, Landroidx/compose/ui/graphics/drawscope/Stroke;
+
+    .line 70
+    .line 71
+    move-object/from16 v21, v4
+
+    .line 72
+    .line 73
+    check-cast v21, Landroidx/compose/ui/graphics/drawscope/Stroke;
+
+    .line 74
+    .line 75
+    move-object/from16 v22, p1
+
+    .line 76
+    .line 77
+    check-cast v22, Landroidx/compose/runtime/Composer;
+
+    .line 78
+    .line 79
+    move-object/from16 v1, p2
+
+    .line 80
+    .line 81
+    check-cast v1, Ljava/lang/Integer;
+
+    .line 82
+    .line 83
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    .line 84
+    .line 85
+    .line 86
+    sget v1, Landroidx/compose/material3/CheckboxKt;->a:F
+
+    .line 87
+    .line 88
+    or-int/lit8 v1, v3, 0x1
+
+    .line 89
+    .line 90
+    invoke-static {v1}, Landroidx/compose/runtime/RecomposeScopeImplKt;->updateChangedFlags(I)I
+
+    .line 91
+    .line 92
+    .line 93
+    move-result v23
+
+    .line 94
+    iget-boolean v1, v0, Leo;->c:Z
+
+    .line 95
+    .line 96
+    iget-object v0, v0, Leo;->b:Landroidx/compose/ui/Modifier;
+
+    .line 97
+    .line 98
+    move-object/from16 v18, v0
+
+    .line 99
+    .line 100
+    move/from16 v16, v1
+
+    .line 101
+    .line 102
+    invoke-static/range {v16 .. v23}, Landroidx/compose/material3/CheckboxKt;->a(ZLandroidx/compose/ui/state/ToggleableState;Landroidx/compose/ui/Modifier;Landroidx/compose/material3/CheckboxColors;Landroidx/compose/ui/graphics/drawscope/Stroke;Landroidx/compose/ui/graphics/drawscope/Stroke;Landroidx/compose/runtime/Composer;I)V
+
+    .line 103
+    .line 104
+    .line 105
+    return-object v2
+
+    .line 106
+    nop
+
+    .line 107
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

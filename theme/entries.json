@@ -1,0 +1,212 @@
+[
+  {
+    "path": "adaptive-navigation-models.json",
+    "type": "application/json; charset=utf-8",
+    "size": 15
+  },
+  {
+    "path": "assets/appBootstrap-pC457zy1.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 32528
+  },
+  {
+    "path": "assets/appConfigStore-DIWUBD0E.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 23990
+  },
+  {
+    "path": "assets/appIconDefinitions-d-wL1l9c.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 154797
+  },
+  {
+    "path": "assets/brand-BwZMsOAr.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 593
+  },
+  {
+    "path": "assets/defineProperty-BmYN5T0L.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 519726
+  },
+  {
+    "path": "assets/DesktopApp-yTGj8tgm.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 2999603
+  },
+  {
+    "path": "assets/desktopBoot-onJACnRI.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 1566
+  },
+  {
+    "path": "assets/desktopBridge-B7I0WF6y.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 5643
+  },
+  {
+    "path": "assets/DesktopHevcHelp-CHpRp5Um.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 90745
+  },
+  {
+    "path": "assets/desktopRuntime-Bte9HZfc.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 752
+  },
+  {
+    "path": "assets/dist-DkguDvwl.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 16381
+  },
+  {
+    "path": "assets/downloadBridge-DLwCmZLa.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 186
+  },
+  {
+    "path": "assets/downloadBridge-DR81oWYB.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 1675
+  },
+  {
+    "path": "assets/entry-DDfxmuSz.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 1540
+  },
+  {
+    "path": "assets/esm-D6hRhZYM.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 761
+  },
+  {
+    "path": "assets/esm-D7JpL5Qz.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 790
+  },
+  {
+    "path": "assets/index-DSpL5Pnj.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 5157
+  },
+  {
+    "path": "assets/mobileBootstrap-uFLXdEhQ.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 3609360
+  },
+  {
+    "path": "assets/mp4box.all-Bdcq-m0Y.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 320405
+  },
+  {
+    "path": "assets/navigation-CqDlKkGG.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 2479
+  },
+  {
+    "path": "assets/src-CHad3rub.css",
+    "type": "text/css; charset=utf-8",
+    "size": 296249
+  },
+  {
+    "path": "assets/src-DL3gjzEG.css",
+    "type": "text/css; charset=utf-8",
+    "size": 287444
+  },
+  {
+    "path": "assets/systemControl-D06RDkbH.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 1440
+  },
+  {
+    "path": "assets/tauriCapacitorBootstrap-BDrgEyKJ.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 3723
+  },
+  {
+    "path": "assets/web--xfNUkMm.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 950
+  },
+  {
+    "path": "assets/web-8-m63YhG.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 4671
+  },
+  {
+    "path": "assets/web-8JpUTV4Z.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 16728
+  },
+  {
+    "path": "assets/web-BUajIfLg.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 988
+  },
+  {
+    "path": "assets/web-CamDKSqm.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 753
+  },
+  {
+    "path": "assets/web-CGG1uI0n.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 854
+  },
+  {
+    "path": "assets/web-CpIusM3u.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 1949
+  },
+  {
+    "path": "assets/web-CsuU__jG.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 797
+  },
+  {
+    "path": "assets/web-czddpegZ.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 5054
+  },
+  {
+    "path": "assets/web-DIGJ0CaA.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 5056
+  },
+  {
+    "path": "assets/web-l2srkUOF.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 855
+  },
+  {
+    "path": "assets/web-UVRE-VET.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 16888
+  },
+  {
+    "path": "assets/web-X2DEk5le.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 1977
+  },
+  {
+    "path": "assets/web-Xb5CogvJ.js",
+    "type": "text/javascript; charset=utf-8",
+    "size": 4625
+  },
+  {
+    "path": "desktop-runtime.json",
+    "type": "application/json; charset=utf-8",
+    "size": 15
+  },
+  {
+    "path": "favicon.svg",
+    "type": "image/svg+xml",
+    "size": 987
+  },
+  {
+    "path": "index.html",
+    "type": "text/html; charset=utf-8",
+    "size": 7427
+  }
+]

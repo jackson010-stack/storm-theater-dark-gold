@@ -1,0 +1,64 @@
+.class public final Lwv2;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+# interfaces
+.implements Lo01;
+
+
+# static fields
+.field public static final a:Lwv2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lwv2;
+
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    sput-object v0, Lwv2;->a:Lwv2;
+
+    .line 8
+    new-instance v0, Lqg2;
+
+    .line 10
+    const/4 v1, 0x1
+
+    .line 11
+    invoke-direct {v0, v1}, Lqg2;-><init>(I)V
+
+    .line 14
+    const-class v1, Ldh2;
+
+    .line 16
+    invoke-static {v1, v0}, Lmh1;->v(Ljava/lang/Class;Lqg2;)Ljava/util/HashMap;
+
+    .line 19
+    move-result-object v0
+
+    .line 20
+    invoke-static {v0}, Lzl2;->b(Ljava/util/HashMap;)V
+
+    .line 23
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Lwa0;->m(Ljava/lang/Object;)Ljava/lang/ClassCastException;
+
+    .line 4
+    move-result-object p0
+
+    .line 5
+    throw p0
+.end method

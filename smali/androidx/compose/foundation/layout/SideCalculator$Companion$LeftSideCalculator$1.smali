@@ -1,0 +1,168 @@
+.class public final Landroidx/compose/foundation/layout/SideCalculator$Companion$LeftSideCalculator$1;
+.super Ljava/lang/Object;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+# interfaces
+.implements Landroidx/compose/foundation/layout/SideCalculator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/compose/foundation/layout/SideCalculator$Companion;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# virtual methods
+.method public adjustInsets(Landroid/graphics/Insets;I)Landroid/graphics/Insets;
+    .locals 1
+
+    .line 1
+    iget p0, p1, Landroid/graphics/Insets;->top:I
+
+    .line 2
+    .line 3
+    iget v0, p1, Landroid/graphics/Insets;->right:I
+
+    .line 4
+    .line 5
+    iget p1, p1, Landroid/graphics/Insets;->bottom:I
+
+    .line 6
+    .line 7
+    invoke-static {p2, p0, v0, p1}, Landroid/graphics/Insets;->of(IIII)Landroid/graphics/Insets;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public consumedOffsets-MK-Hz9U(J)J
+    .locals 4
+
+    .line 1
+    const/16 p0, 0x20
+
+    .line 2
+    .line 3
+    shr-long/2addr p1, p0
+
+    .line 4
+    long-to-int p1, p1
+
+    .line 5
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    int-to-long p1, p1
+
+    .line 14
+    const/4 v0, 0x0
+
+    .line 15
+    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v0
+
+    .line 19
+    int-to-long v0, v0
+
+    .line 20
+    shl-long p0, p1, p0
+
+    .line 21
+    .line 22
+    const-wide v2, 0xffffffffL
+
+    .line 23
+    .line 24
+    .line 25
+    .line 26
+    .line 27
+    and-long/2addr v0, v2
+
+    .line 28
+    or-long/2addr p0, v0
+
+    .line 29
+    invoke-static {p0, p1}, Landroidx/compose/ui/geometry/Offset;->constructor-impl(J)J
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-wide p0
+
+    .line 33
+    return-wide p0
+.end method
+
+.method public consumedVelocity-QWom1Mo(JF)J
+    .locals 0
+
+    .line 1
+    invoke-static {p1, p2}, Landroidx/compose/ui/unit/Velocity;->getX-impl(J)F
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    sub-float/2addr p0, p3
+
+    .line 6
+    const/4 p1, 0x0
+
+    .line 7
+    invoke-static {p0, p1}, Landroidx/compose/ui/unit/VelocityKt;->Velocity(FF)J
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-wide p0
+
+    .line 11
+    return-wide p0
+.end method
+
+.method public motionOf(FF)F
+    .locals 0
+
+    .line 1
+    return p1
+.end method
+
+.method public valueOf(Landroid/graphics/Insets;)I
+    .locals 0
+
+    .line 1
+    iget p0, p1, Landroid/graphics/Insets;->left:I
+
+    .line 2
+    .line 3
+    return p0
+.end method

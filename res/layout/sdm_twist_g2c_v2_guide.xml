@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/sdm_twist_bottom_guide_container" android:background="#66000000" android:clickable="false" android:layout_width="fill_parent" android:layout_height="179.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="bottom|center" android:orientation="vertical" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:paddingBottom="8.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/sdm_twist_phone_icon" android:clickable="false" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/sdm_interaction_twist_icon" android:scaleType="fitCenter" android:contentDescription="@null" />
+        <TextView android:textSize="20.0sp" android:textColor="#ffbebebe" android:gravity="center" android:id="@id/sdm_twist_main_title" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/sdm_g2c_twist_main_title" android:textAlignment="gravity" />
+        <TextView android:textSize="16.0sp" android:textColor="#ffbebebe" android:gravity="center" android:id="@id/sdm_twist_subtitle" android:paddingBottom="6.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/sdm_g2c_twist_subtitle" android:textAlignment="gravity" />
+    </LinearLayout>
+</RelativeLayout>

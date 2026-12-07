@@ -1,0 +1,56 @@
+.class public final Landroidx/lifecycle/SavedStateHandlesVM;
+.super Landroidx/lifecycle/ViewModel;
+.source "r8-map-id-0653bbe43f12ba6a28dee35d6789dd2998cfef73c3afab27fb2fbce420354bd9"
+
+
+# instance fields
+.field public final b:Ljava/util/LinkedHashMap;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Landroidx/lifecycle/ViewModel;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/LinkedHashMap;
+
+    .line 5
+    .line 6
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Landroidx/lifecycle/SavedStateHandlesVM;->b:Ljava/util/LinkedHashMap;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getHandles()Ljava/util/Map;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Landroidx/lifecycle/SavedStateHandle;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Landroidx/lifecycle/SavedStateHandlesVM;->b:Ljava/util/LinkedHashMap;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
